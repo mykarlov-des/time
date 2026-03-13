@@ -1,4 +1,8 @@
-# Time — iOS App
+# Time — iOS App + Claude Hub
+
+## Claude Setup
+Run `.claude/setup.sh` to install all plugins on a new machine.
+Custom commands are in `.claude/commands/`. Add new ones there to keep them versioned.
 
 ## Project Overview
 iOS app built with Swift and SwiftUI. Target platform: iOS 16+.
